@@ -14,5 +14,6 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - jerry -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Kylie -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Siddhi -- [Title of homework](Link to your homework sketch named ims01-nickname)
+- Summer -- [Title of homework](Link to your homework sketch named ims01-nickname)
 
 ## [Use Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
