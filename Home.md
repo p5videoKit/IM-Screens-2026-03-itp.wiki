@@ -14,11 +14,9 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - jerry -- [ims01-jerry](https://editor.p5js.org/jerryisjenny/sketches/97ZwpChfu)
 - Kylie -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Yifan -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- Kayla -- [Original sketch]
-(https://editor.p5js.org/xanderking/sketches/kxRi3T9xr)
+- Kayla -- [Original sketch](https://editor.p5js.org/xanderking/sketches/kxRi3T9xr)
 
-[My modified sketch]
-(https://editor.p5js.org/roxwav/sketches/8elzWKVr1)
+[My modified sketch](https://editor.p5js.org/roxwav/sketches/8elzWKVr1)
 
 Sketch name: ims01-kayla
   <!-- - Siddhi -- [Title of homework](Link to your homework sketch named ims01-nickname) -->
