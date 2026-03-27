@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Althea -- [Title of homework](Link to your homework sketch named ims01-Althea)
-- Arial -- [Title of homework](Link to your homework sketch named ims01-nickname)
+- Arial -- [ims01-Arial](https://editor.p5js.org/rh3900/sketches/Qatyqx96k)
 - gabriel -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - jerry -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Kylie -- [Title of homework](Link to your homework sketch named ims01-nickname)
