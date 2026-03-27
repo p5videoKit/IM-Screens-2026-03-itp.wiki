@@ -8,7 +8,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 **Week 01 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- Althea -- [Title of homework](Link to your homework sketch named ims01-Althea)
+- Althea -- [ims01-Althea](https://editor.p5js.org/AltheaXiu/sketches/p9qvZrkDf)
 - Arial -- [ims01-Arial](https://editor.p5js.org/rh3900/sketches/Qatyqx96k)
 - gabriel -- [hw-1](https://editor.p5js.org/gg447062/sketches/dpUAtjDYr)
 - jerry -- [ims01-jerry](https://editor.p5js.org/jerryisjenny/sketches/97ZwpChfu)
