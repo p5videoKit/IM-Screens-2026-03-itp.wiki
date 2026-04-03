@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - Your NickName -- [Title of homework](Link to your homework sketch named ims02-nickname)
 - Althea -- [ims02-Althea](https://editor.p5js.org/AltheaXiu/sketches/S8DYwLyJ6)
 - Arial -- [ims02-Arial](https://editor.p5js.org/rh3900/sketches/ZxzGdEvlx)
-- gabriel -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
+- gabriel -- [ims02-gabriel](https://editor.p5js.org/gg447062/sketches/GwcM5PWTce)
 - jerry -- [ims02-jerry](https://editor.p5js.org/jerryisjenny/sketches/-pYXAsW3B)
 - Kylie -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
 - Yifan -- [ims02-yifan](https://editor.p5js.org/yc4351/sketches/UAXmdBMhd)
