@@ -1,5 +1,20 @@
 Welcome to the IM-Screens-2026-03-itp wiki!
 
+## Week 03 Homework
+
+- [details](https://github.com/p5videoKit/IM-Screens-2026-03-itp/blob/main/weeks/03_time.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- Your NickName -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- Althea -- [ims03-nickname](Link to your homework sketch named ims03-Althea)
+- Arial -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- gabriel -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- jerry -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- Kylie -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- Yifan -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- Kayla -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+
 ## Week 02 Homework
 
 - prepare a p5js sketch to display on a big screen
