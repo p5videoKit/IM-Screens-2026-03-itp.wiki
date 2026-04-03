@@ -14,7 +14,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - jerry -- [ims02-jerry](https://editor.p5js.org/jerryisjenny/sketches/-pYXAsW3B)
 - Kylie -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
 - Yifan -- [ims02-yifan](https://editor.p5js.org/yc4351/sketches/UAXmdBMhd)
-- Kayla -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
+- Kayla -- [ims02-kayla](https://editor.p5js.org/roxwav/full/8elzWKVr1)
 
 ## Week 01 Homework
 
