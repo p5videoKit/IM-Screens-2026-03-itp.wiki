@@ -13,7 +13,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - gabriel -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
 - jerry -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
 - Kylie -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
-- Yifan -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
+- Yifan -- [ims02-yifan](https://editor.p5js.org/yc4351/sketches/UAXmdBMhd)
 - Kayla -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
 
 ## Week 01 Homework
