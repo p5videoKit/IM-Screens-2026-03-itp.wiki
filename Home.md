@@ -13,7 +13,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - jerry -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
 - Kylie -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
 - Yifan -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
-- Kayla -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- Kayla -- [ims03-roxwav](https://editor.p5js.org/roxwav/full/8elzWKVr1)
 
 ## Week 02 Homework
 
