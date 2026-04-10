@@ -7,3 +7,7 @@ ALso the mouse X position controls grid spacing: move right for smaller, move le
 
 The original sketch used a fixed 640x480 canvas, I replaced createCanvas(640, 480) with createCanvas(windowWidth, windowHeight), and added a fullscreen button and F key toggle.
 
+# Week 3 hw
+https://editor.p5js.org/yc4351/sketches/rlHCxZzhz
+1. Grid spacing oscillates with sin(millis() / 2000), so the image slowly pulses between small grid and bigger on its own (~12s cycle).
+2. Color drift: Switched to HSB color mode and added a time-based hue offset (millis() / 50 % 360). The whole palette gradually cycles through the spectrum (~18s per loop).
