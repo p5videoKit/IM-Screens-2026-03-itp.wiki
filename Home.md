@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - Althea -- [ims03-nickname](Link to your homework sketch named ims03-Althea)
 - Arial -- [ims03-Arial](https://editor.p5js.org/rh3900/sketches/25k0XH6sn)
 - gabriel -- [ims03-Gabriel](https://editor.p5js.org/gg447062/sketches/UHoRrsNbQ)
-- jerry -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
+- jerry -- [ims03-jerry](https://editor.p5js.org/jerryisjenny/sketches/lYldWnUK6)
 - Kylie -- [ims03-nickname](Link to your homework sketch named ims03-nickname)
 - Yifan -- [ims03-yifan](https://editor.p5js.org/yc4351/sketches/rlHCxZzhz)
 - Kayla -- [ims03-roxwav](https://editor.p5js.org/roxwav/full/8elzWKVr1)
