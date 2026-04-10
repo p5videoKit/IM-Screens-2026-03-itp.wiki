@@ -1,3 +1,7 @@
+# My repo
+[repo link](https://github.com/ccyffan/ims-2026-yifan)
+
+
 # week 2 hw
 
 https://editor.p5js.org/yc4351/sketches/UAXmdBMhd
