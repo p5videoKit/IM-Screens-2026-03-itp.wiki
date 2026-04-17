@@ -3,6 +3,81 @@ Hello world
 - [ims-Arial-repo](https://github.com/RuijiaHu/ims-2026-Arial)
 
 # **Week 1**
+[ims01-Arial](https://editor.p5js.org/rh3900/sketches/Qatyqx96k)
+
+# **Week 2**
+[ims02-Arial](https://editor.p5js.org/rh3900/sketches/ZxzGdEvlx)
+
+# **Week 3**
+[ims03-Arial](https://editor.p5js.org/rh3900/sketches/25k0XH6sn)
+## What changed from last week
+
+Last week's sketch had a single star controlled by global variables and a mouse/auto-wander toggle. This version refactors everything into a `Star` class and scales up to 500 independently moving stars, plus adds webcam-based person detection so stars avoid whoever is standing in front of the screen.
+
+---
+
+## Structural changes
+
+### Refactoring into a class
+
+The biggest change was turning all the global physics variables into a `Star` class. Previously `centerX`, `centerY`, `accelX`, `accelY`, `nodeX[]`, etc. all lived at the top level — fine for one star, impossible for many. Each `Star` instance now owns all of its own state:
+
+- its own `noiseOffsetX` / `noiseOffsetY` (initialized with `random(10000)` so no two stars follow the same path)
+- its own `noiseSpeed` (randomized per mini star so they don't clump)
+- its own `springing` value (randomized between `0.0005` and `0.0015` for mini stars)
+- its own fixed `starColor` assigned at birth from a random hue
+
+The main star is `new Star(width/2, height/2, 45, false)`. Mini stars are `new Star(randomX, randomY, random(15,30), true)`. The `isMini` flag controls which behaviors apply.
+
+### Timed spawning cycle
+
+Mini stars don't all appear at once. One star is added every `INTERVAL = 40` seconds up to `MAX_STARS = 500`. The timing is driven by `millis()`:
+
+```js
+let needed = min(floor(elapsed / INTERVAL), MAX_STARS);
+while (miniStars.length < needed) {
+  miniStars.push(new Star(...));
+}
+```
+
+Once all 500 stars have appeared and one more interval passes, everything resets: `miniStars = []` and `cycleStart = millis()`. The full cycle takes about 5.5 hours.
+
+---
+
+## New features
+
+### Background shifts with time of day
+
+```js
+let bgB = map(hour(), 0, 23, 5, 20);
+background(240, 30, bgB, 50);
+```
+
+The brightness of the background darkens at night and brightens midday. Subtle but changes the mood of the piece over a full day.
+
+### Person detection and avoidance
+
+Used `ml5.bodyPose` with MoveNet. Each frame, `updatePersonCircle()` filters keypoints above `0.3` confidence, averages them into a center point, and finds the radius as the distance to the furthest keypoint plus 40px of padding.
+
+`getTargetAvoidingCircle()` checks if a star's next wander target falls inside that circle. If it does, it pushes the target outward to just past the circle edge along the same angle:
+
+```js
+let angle = atan2(t.y - circle.cy, t.x - circle.cx);
+t.x = circle.cx + cos(angle) * (circle.r + push);
+t.y = circle.cy + sin(angle) * (circle.r + push);
+```
+
+Stars still follow their own Perlin noise path — they just can't wander into the person's space.
+
+---
+
+## Difficulties
+
+**Stars clumping at the same spot.** When I first tested multiple stars they all wandered toward the same area because noise with the same seed produces the same path. Fixed by initializing `noiseOffsetX` and `noiseOffsetY` with `random(10000)` in the constructor so every star starts at a different position in the noise field.
+
+**Breathing all out of sync.** I first tried driving the breathing with `frameCount` per star, which meant every star was at a different phase. Switching to the real clock (`minute() + second() / 60.0`) made them all breathe together, which felt much more intentional.
+
+**Testing pose avoidance without standing in front of the camera constantly.** Added a keyboard shortcut: pressing `S` instantly spawns all 500 stars and rewinds `cycleStart` so the timer behaves correctly. Made it much easier to check that the avoidance logic worked at scale.
 
 
 # **Week 4** - Final Project Proposal — Constellation of Selves
