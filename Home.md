@@ -42,7 +42,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - Arial -- [ims02-Arial](https://editor.p5js.org/rh3900/sketches/ZxzGdEvlx)
 - gabriel -- [ims02-gabriel](https://editor.p5js.org/gg447062/sketches/GwcM5PWTc)
 - jerry -- [ims02-jerry](https://editor.p5js.org/jerryisjenny/sketches/-pYXAsW3B)
-- Kylie -- [ims02-nickname](Link to your homework sketch named ims02-nickname)
+- Kylie -- [ims02-kylie](https://editor.p5js.org/kr3531/sketches/kvnxab5ks)
 - Yifan -- [ims02-yifan](https://editor.p5js.org/yc4351/sketches/UAXmdBMhd)
 - Kayla -- [ims02-kayla](https://editor.p5js.org/roxwav/full/8elzWKVr1)
 
