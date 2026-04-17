@@ -35,5 +35,7 @@ Core Features:
 
 My first version was super funny and I'll keep working on it..
 https://editor.p5js.org/yc4351/sketches/NGX-4DHAo
+<img width="408" height="511" alt="截屏2026-04-17 上午1 13 56" src="https://github.com/user-attachments/assets/255acc80-372c-47a5-b692-f5d92f8c1f25" />
+
 
 
