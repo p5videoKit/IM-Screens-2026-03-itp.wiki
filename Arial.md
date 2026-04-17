@@ -2,7 +2,7 @@ Hello world
 
 - [ims-Arial-repo](https://github.com/RuijiaHu/ims-2026-Arial)
 
-
+# **Week 1**
 
 
 # **Week 4** - Final Project Proposal — Constellation of Selves
