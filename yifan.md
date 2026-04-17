@@ -17,7 +17,7 @@ https://editor.p5js.org/yc4351/sketches/rlHCxZzhz
 2. Color drift: Switched to HSB color mode and added a time-based hue offset (millis() / 50 % 360). The whole palette gradually cycles through the spectrum (~18s per loop).
 
 # week 4 hw - final proposal
-I wanna do doodle face sketch live camera?like children's drawing, in a minimal but funny style. I'll try to use a user’s live camera input, into a sketch-style portrait.
+I wanna do doodle face sketch live camera?like children's drawing, in a minimal but funny style. I'll try to use a user’s live camera input, into a sketch-style portrait. Code is essentially precise and orderly, but the charm of children's paintings lies precisely in their "imprecision". So I'm very curious if algorithms can learn to draw as "poorly" as children.
 
 Below is my moodboard:
 <img width="800" height="400" alt="moodboard" src="https://github.com/user-attachments/assets/83686c23-3cff-48fb-a084-1c751c4a6e6e" />
