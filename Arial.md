@@ -121,7 +121,7 @@ Once they hit **Done**, their star syncs to the shared sketch in real time and j
 
 | Week | Goal |
 |------|------|
-| Week 1 | Spawn multiple stars on the canvas; each star holds its own independent physics state and noise offset; change the ml5 setting into showing the human body rig??(don't know if its called like that, but it shows the lines) |
+| Week 1 | Spawn multiple stars on the canvas; each star holds its own independent physics state and noise offset; change the ml5 setting into showing the human body rig??(don't know if its called like that, but it shows the lines), and the interactable effects |
 | Week 2 | Build the mobile customization page (color picker, size slider, name input + font choice); wire up Firebase so star data syncs to the main sketch in real time |
 | Week 3 | Polish the constellation visuals; handle edge cases (too many stars, overlap); test the full QR code flow end-to-end with real users |
 
