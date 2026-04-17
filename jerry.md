@@ -1,6 +1,6 @@
 - [class repo](https://github.com/jerryisjenny/ims-2026-jerry)
 
-Week4 Final proposal
+# Week4 Final proposal
 
 Inspired by the surreal imagery of a vending machine selling human heads/expressions, I want to create a p5.js interactive experience designed for a screen placed next to a physical or virtual vending machine. The concept explores the "commodification of identity." Users will scan a QR code to access a mobile interface where they can capture their faces. Using p5.js, their faces will be processed with various filters and then "stocked" into the digital vending machine on the main screen. It creates a loop where people’s expressions become the products themselves.
 
