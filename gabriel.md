@@ -9,9 +9,17 @@
 For this one I was messing around with making gradients as textures for objects. At first I tried to make the texture a moving 3d shape in a graphics object with a transparent background so that it had a delay. I couldn't get it to delay even with very low alpha values so I switched to the gradient. Maybe it was something with WEBGL?
 
 ## Week 2
+
 [sketch](https://editor.p5js.org/gg447062/sketches/GwcM5PWTc)
+
+i want to redo this sketch because this one felt unfinished
+
 ## Week 3
+
 [sketch](https://editor.p5js.org/gg447062/sketches/UHoRrsNbQ)
+
+when I think of time in a p5 sketch I always think of animation and sine waves so I decided to combine a sine wave with a [metaballs sketch](https://www.youtube.com/watch?v=ccYLb7cLB1I) from dan shiffman
+
 ## Week 4
 
-I decided to try and make a new version of [project](https://youtu.be/sX2Wjq659Tg) I made a few years ago that was a hand drawn frame-by-frame animation. I want to update it to use particles that shift from one one position to another, forming different images in a cycle
+I decided to try and make a new version of a [project](https://youtu.be/sX2Wjq659Tg) I made a few years ago that was a hand drawn frame-by-frame animation. I want to update it to use particles that shift from one one position to another, forming different images in a cycle
