@@ -23,3 +23,9 @@ when I think of time in a p5 sketch I always think of animation and sine waves s
 ## Week 4
 
 I decided to try and make a new version of a [project](https://youtu.be/sX2Wjq659Tg) I made a few years ago that was a hand drawn frame-by-frame animation. I want to update it to use particles that shift from one one position to another, forming different images in a cycle
+
+
+## Week 5
+
+I made some good progress on my sketch. i was able to get points that have a start position and a destination and can move from start to end over a specific period of time and then rest for another period of time before receiving a new destination and beginning the cycle again. 
+I also made a second sketch using the logic from JHT's drawPoints sketch to draw some paths and save them to a json file for use in the main sketch. 
