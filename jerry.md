@@ -29,3 +29,6 @@ Visual reference
 Tech reference 
 
 [p5.videoKit](https://github.com/molab-itp/p5videoKit)
+
+# Week5
+Create the phone site, use claude to help me to understand the code, rn just make the detected face pixelize.
