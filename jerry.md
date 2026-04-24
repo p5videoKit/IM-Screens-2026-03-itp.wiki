@@ -32,4 +32,5 @@ Tech reference
 
 # Week5
 Create the phone site, use claude to help me to understand the code, rn just make the detected face pixelize.
+
 Plan: Create the display site, test the firebase, update the filter(if i have time)
