@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 **Week 06 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims06-nickname)
-- Althea -- [Title of homework](Link to your homework sketch named ims06-Althea)
+- Althea -- [Title of homework](Link to your homework sketch named ims06-nickname)
 - Arial -- [Title of homework](Link to your homework sketch named ims06-nickname)
 - gabriel -- [Title of homework](Link to your homework sketch named ims06-nickname)
 - jerry -- [Title of homework](Link to your homework sketch named ims06-nickname)
@@ -22,7 +22,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 **Week 05 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims05-nickname)
-- Althea -- [Title of homework](Link to your homework sketch named ims05-Althea)
+- Althea -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - Arial -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - gabriel -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - jerry -- [Title of homework](Link to your homework sketch named ims05-nickname)
