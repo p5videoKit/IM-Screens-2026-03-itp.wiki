@@ -27,5 +27,7 @@ I decided to try and make a new version of a [project](https://youtu.be/sX2Wjq65
 
 ## Week 5
 
+[sketch](https://gg447062.github.io/ims-2026-gabriel/ims05-gabriel/index.html)
+
 I made some good progress on my sketch. i was able to get points that have a start position and a destination and can move from start to end over a specific period of time and then rest for another period of time before receiving a new destination and beginning the cycle again. 
 I also made a second sketch using the logic from JHT's drawPoints sketch to draw some paths and save them to a json file for use in the main sketch. 
