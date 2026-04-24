@@ -131,3 +131,51 @@ Once they hit **Done**, their star syncs to the shared sketch in real time and j
 - **Real-time sync**: comparing different methods and choose which to achieve
 - **Name inside a curved shape**: clipping text inside a wobbly `curveVertex` shape will need some canvas masking work
 - **Mobile layout**: the customization UI needs to feel natural on a small screen
+
+
+# Week 5 Progress
+
+## What I built
+
+Starting from last week's single soft-body star with Perlin noise auto-wander, I expanded the sketch into a full interactive installation that responds to a person's body and hands in real time.
+
+---
+
+## 1. Simultaneous both body and hand detection with ml5.js
+
+I ran two ml5 models at the same time in the same sketch:
+
+- **`ml5.bodyPose`** using the MoveNet backend, which detects 17 body keypoints (shoulders, elbows, wrists, hips, knees, etc.)
+- **`ml5.handPose`** which detects 21 keypoints per hand, covering every finger joint down to the fingertip
+
+Both models share the same hidden webcam feed (`video.size(640, 480)`, `video.hide()`). Each model gets its own callback and writes into its own array (`poses` and `hands`), so they run independently without blocking each other.
+
+One technical challenge here was coordinate mapping. The video is `640×480` but the canvas fills the full window, so every keypoint has to be scaled with `scaleX = width / video.width` and `scaleY = height / video.height`. The horizontal axis also needs to be mirrored (`video.width - kp.x`) so the skeleton matches the person's actual left and right on screen. Hand keypoints don't have a confidence score the way body keypoints do, so they use all 21 points directly without filtering.
+
+---
+
+## 2. Interactions
+
+### Stars orbit your body and you can play with them
+
+Body and hand keypoints are merged every frame into a single `repulsePoints` array. Inside the `Star` class, after the spring physics runs, each star checks its distance to every repulse point. If it's within **120px**, a force is applied directly to its acceleration pointing away from that keypoint, the closer it is, the stronger the push:
+
+```js
+let force = map(d, 0, repulseRadius, maxForce, 0);
+let a = atan2(this.centerY - kp.cy, this.centerX - kp.cx);
+this.accelX += cos(a) * force;
+this.accelY += sin(a) * force;
+```
+
+Because the force is added to acceleration (not position), and damping brings acceleration back toward zero each frame, the stars don't just snap away — they drift and flow around the body's outline. Moving your arm quickly creates a wake, and holding a hand still lets stars settle into orbit around it.
+
+### Cupped hands pull all stars into a ball
+
+Every frame, `updateBallConstraint()` checks whether two hands are detected and their wrists are between **80–350px** apart. If they are, it creates a `ballConstraint` — a circle centered between the two wrists with radius proportional to the distance between them (`r = d * 0.3`).
+
+When `ballConstraint` is active, two things happen simultaneously:
+
+1. Every star's wander target switches from the full canvas to a point inside the constraint circle (computed with Perlin noise mapped to `[0, constraint.r]`), so the spring physics pulls them inward
+2. The body/hand repulsion is **disabled** entirely, so nothing is pushing them away
+
+The result is that stars rush in from all directions and compress into a living, wobbling ball between the palms. Slowly bringing the hands closer shrinks the ball radius and squeezes the stars tighter. Opening the hands drops `ballConstraint` back to null and the repulsion force turns back on — the stars scatter outward again.
