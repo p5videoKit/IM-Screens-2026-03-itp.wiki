@@ -31,3 +31,7 @@ I decided to try and make a new version of a [project](https://youtu.be/sX2Wjq65
 
 I made some good progress on my sketch. i was able to get points that have a start position and a destination and can move from start to end over a specific period of time and then rest for another period of time before receiving a new destination and beginning the cycle again. 
 I also made a second sketch using the logic from JHT's drawPoints sketch to draw some paths and save them to a json file for use in the main sketch. 
+
+## Week 6
+
+For next week I plan on adding another state to the cycle so that it becomes rest -> noise -> transition and the cycle begins again. I also want to add more drawings and see if I can handle the difference in point count between drawings in a more elegant way.
