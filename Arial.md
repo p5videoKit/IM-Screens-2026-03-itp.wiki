@@ -135,7 +135,7 @@ Once they hit **Done**, their star syncs to the shared sketch in real time and j
 
 # Week 5 Progress
 
-## What I built
+## [What I built](https://editor.p5js.org/rh3900/full/FX6jLbgeU)
 
 Starting from last week's single soft-body star with Perlin noise auto-wander, I expanded the sketch into a full interactive installation that responds to a person's body and hands in real time.
 
