@@ -1,8 +1,10 @@
 Welcome to the IM-Screens-2026-03-itp wiki!
 
-**Week 05 Homework Links**
+## Week 05 Homework Links
 
 - [details](https://github.com/p5videoKit/IM-Screens-2026-03-itp/blob/main/weeks/05_proposal.md#homework-week05)
+
+**Week 05 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - Althea -- [Title of homework](Link to your homework sketch named ims05-Althea)
