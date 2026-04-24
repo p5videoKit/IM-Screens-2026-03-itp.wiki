@@ -1,5 +1,18 @@
 Welcome to the IM-Screens-2026-03-itp wiki!
 
+**Week 05 Homework Links**
+
+- [details](https://github.com/p5videoKit/IM-Screens-2026-03-itp/blob/main/weeks/05_proposal.md#homework-week05)
+
+- Your NickName -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- Althea -- [Title of homework](Link to your homework sketch named ims05-Althea)
+- Arial -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- gabriel -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- jerry -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- Kylie -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- Yifan -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- Kayla -- [Title of homework](Link to your homework sketch named ims05-nickname)
+
 ## Week 04 Homework
 
 - [details](https://github.com/p5videoKit/IM-Screens-2026-03-itp/blob/main/weeks/04_video.md#homework-week04)
