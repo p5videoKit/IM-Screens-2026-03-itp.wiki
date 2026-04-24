@@ -156,7 +156,7 @@ One technical challenge here was coordinate mapping. The video is `640×480` but
 
 ## 2. Interactions
 
-### Stars orbit your body and you can play with them
+### a.Stars orbit your body and you can play with them
 
 Body and hand keypoints are merged every frame into a single `repulsePoints` array. Inside the `Star` class, after the spring physics runs, each star checks its distance to every repulse point. If it's within **120px**, a force is applied directly to its acceleration pointing away from that keypoint, the closer it is, the stronger the push:
 
@@ -169,7 +169,7 @@ this.accelY += sin(a) * force;
 
 Because the force is added to acceleration (not position), and damping brings acceleration back toward zero each frame, the stars don't just snap away — they drift and flow around the body's outline. Moving your arm quickly creates a wake, and holding a hand still lets stars settle into orbit around it.
 
-### Cupped hands pull all stars into a ball
+### b.Cupped hands pull all stars into a ball
 
 Every frame, `updateBallConstraint()` checks whether two hands are detected and their wrists are between **80–350px** apart. If they are, it creates a `ballConstraint` — a circle centered between the two wrists with radius proportional to the distance between them (`r = d * 0.3`).
 
