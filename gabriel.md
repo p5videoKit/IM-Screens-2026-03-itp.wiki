@@ -40,5 +40,5 @@ For next week I plan on adding another state to the cycle so that it becomes res
 
 [sketch](https://gg447062.github.io/ims-2026-gabriel/ims05-gabriel/index.html)
 
-I was able to add the third state to the sketch and added new drawings. I also updated the drawing tool used to generate the paths to allow for more control over how paths are saved to the json file. [drawing tool](https://gg447062.github.io/ims-2026-gabriel/ims04-gabriel/index.html) I used portraits of members of the Russian avant garde collective called OBERIU.
+I was able to add the third state to the sketch and added new drawings. I also updated the drawing tool used to generate the paths to allow for more control over how paths are saved to the json file. Drawing tool [here](https://gg447062.github.io/ims-2026-gabriel/ims04-gabriel/index.html). I used portraits of members of the Russian avant garde collective called OBERIU.
 More info on them [here](https://en.wikipedia.org/wiki/Oberiu)
