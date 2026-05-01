@@ -13,12 +13,17 @@ The simplest approach is to connect ml5's faceMesh keypoints with curves. The re
 What I do instead is measure proportions, push exaggerated versions of those measurements, and use them to pick a stylized shape category. A rounder face gets a round head, a longer face gets a stretched head, and so on.
 
 `const faceRatio = faceWidth / faceHeight;`
+
 `const faceRatioEx = exaggerate(faceRatio, 0.78, 1.45);  // push away from average`
 
 `if (faceRatioEx >= 0.86)      headShape = "round";`
+
 `else if (faceRatioEx <= 0.70) headShape = "long";`
+
 `else if (roundness > 1.14)    headShape = "soft";`
+
 `else                          headShape = "oval";`
+
 
 The same approach is used for eye openness, mouth width, nose length and width, and lip thickness. Each measurement is exaggerated and then mapped to a category. Different people end up looking different in the output because their measured ratios fall into different categories.
 
