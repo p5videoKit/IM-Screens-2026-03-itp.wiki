@@ -1,3 +1,29 @@
+*For the final piece, this is an interactive art piece that combines moving lights with real-time sound in p5.js. It starts with 1,500 particles grouped in the center to look like a glowing star cluster. Instead of moving randomly, these particles follow smooth, wave-like paths created by mathematical "noise," making them look like they are floating in water.
+
+When particles get close to each other, they automatically connect with thin lines to form a digital web. This whole system reacts to the mouse: as we move, the sound changes its pitch and clarity. By linking movement and music, the project creates a simple but beautiful sensory experience where you can "touch" the digital flow.
+
+1. The Sound Source (The Instrument)
+The code uses a Sine Wave Oscillator. A sine wave is the purest and smoothest type of sound. It was chosen to match the "organic and fluid" visual style of your particles.
+
+2. The Filter (The Texture)
+Before hearing the sound, it passes through a Low-Pass Filter (LPF).
+
+This filter acts like a "muffler." When the filter frequency is low, the sound is deep and muffled (like hearing music through a wall).
+
+When the filter opens up, the sound becomes bright and sharp.
+
+3. Real-time Mapping (The Interaction)
+The sound changes based on how you move your mouse. Map the physical actions to sound parameters:
+
+Vertical Position (Y-axis) → Pitch: Moving the mouse up makes the note higher; moving it down makes it deeper.
+
+Movement Speed → Brightness & Volume: If moving the mouse quickly, the filter opens up and the volume increases. This creates a "shimmering" effect that makes the particles feel energetic.
+
+https://ai.studio/apps/0b413c23-96ae-49c7-ab3e-a29452cc1753
+-> I also made a prototype of using sound wave oscillator with google ai studio build!
+
+
+
 Week 6 Plan
 Next week, I will add color variations, demonstrate how the system reacts to different images, and incorporate hand-tracking if possible.
 
