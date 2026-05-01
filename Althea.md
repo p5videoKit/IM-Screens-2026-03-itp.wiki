@@ -5,7 +5,7 @@ https://editor.p5js.org/AltheaXiu/sketches/sREaI9DlU
 
 Documentation
 MoMo is an interactive digital artwork combining hand-drawn character design with real-time computer vision. The character was hand-illustrated as a spirit, then brought to life as a particle system that responds to the viewer's physical presence.
-When a viewer holds up their hand in front of the camera, thousands of glowing particles assemble into MoMo's form. When the hand disappears, MoMo dissolves back into drifting stardust — creating a universe-like atmosphere where the spirit only exists when called.
+When a viewer holds up their hand in front of the camera, thousands of glowing particles assemble into MoMo's form. When the hand disappears, MoMo dissolves back into drifting stardust， creating a universe-like atmosphere where the spirit only exists when called.
 
 Technical Implementation
 Tools used: p5.js (editor.p5js.org), MediaPipe Hands (Google), Claude (Anthropic) for coding assistance.
