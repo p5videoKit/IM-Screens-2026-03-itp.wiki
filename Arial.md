@@ -182,7 +182,7 @@ The result is that stars rush in from all directions and compress into a living,
 
 # Week 6 Progress
 
-## What I built
+## [What I built](https://[ruijiahu.github.io/ims-2026-Arial/ims05-Arial/index.html](https://ruijiahu.github.io/ims-2026-Arial/ims05-Arial/index.html)
 
 This week I connected the installation to the outside world. Anyone in the room can now scan a QR code, open a mobile page on their phone, customize their own star, and watch it appear live on the main canvas.
 
