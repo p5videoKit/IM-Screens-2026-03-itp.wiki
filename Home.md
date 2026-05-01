@@ -8,7 +8,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims06-nickname)
 - Althea -- [Title of homework](Link to your homework sketch named ims06-nickname)
-- Arial -- [Title of homework](Link to your homework sketch named ims06-nickname)
+- Arial -- [ims-06-Arial](https://ruijiahu.github.io/ims-2026-Arial/ims05-Arial/index.html)
 - gabriel -- [Title of homework](Link to your homework sketch named ims06-nickname)
 - jerry -- [ims-06-jerry](https://github.com/jerryisjenny/ims-2026-jerry/tree/main/FinalVending)
 - Kylie -- [Title of homework](Link to your homework sketch named ims06-nickname)
