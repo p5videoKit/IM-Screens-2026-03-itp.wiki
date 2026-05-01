@@ -11,6 +11,15 @@ The starting point was that I wanted to use code to imitate kid drawings, that h
 ### Final Version:
 
 https://editor.p5js.org/yc4351/sketches/jawb8K6LA
+
+* Built with p5.js + ml5's faceMesh, bodyPose, and handPose
+* After faceMesh returns the keypoints, I don't connect them directly. Instead I measure proportions (face width-to-height ratio, eye openness, mouth width, nose length and width), exaggerate them, and map them into preset shape categories e.g. a rounder face gets a round head, a longer face gets a stretched head, wider-open eyes get bigger pupils
+* All shapes are drawn through two helpers with random jitter, imperfectEllipse and wavyLine. Every vertex gets a small per-frame random() offset so lines don't look clean
+* The crayon hair was the hardest I use canvas's ctx.clip() to turn the hair outline into a mask, then draw half-transparent 45° diagonal strokes and shorter strokes inside the mask to imitate the back-and-forth texture of a crayon
+For multi-person detection I added a memory system using nearest-neighbor matching, so each person's hair color and shirt color are cached and don't flicker across frames
+* Background suns, clouds, grass, and flowers are randomly generated in setup() and again whenever you click New Scene
+* Uses Claude Opus 4.7 Adaptive
+
 <img width="548" height="438" alt="截屏2026-05-01 上午12 52 45" src="https://github.com/user-attachments/assets/2d74b040-006a-4c7c-a7fc-c91ed511c39f" />
 <img width="600" height="300" alt="WechatIMG213573" src="https://github.com/user-attachments/assets/8241fd6b-4d4f-4ef9-ad3b-1b1db4816cef" />
 
