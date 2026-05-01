@@ -20,6 +20,7 @@ For multi-person detection I added a memory system using nearest-neighbor matchi
 * Background suns, clouds, grass, and flowers are randomly generated in setup() and again whenever you click New Scene
 * Uses Claude Opus 4.7 Adaptive
 
+some funny screenshots:
 <img width="548" height="438" alt="截屏2026-05-01 上午12 52 45" src="https://github.com/user-attachments/assets/2d74b040-006a-4c7c-a7fc-c91ed511c39f" />
 <img width="600" height="300" alt="WechatIMG213573" src="https://github.com/user-attachments/assets/8241fd6b-4d4f-4ef9-ad3b-1b1db4816cef" />
 
