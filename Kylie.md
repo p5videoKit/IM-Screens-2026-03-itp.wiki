@@ -1,4 +1,7 @@
-*For the final piece, this is an interactive art piece that combines moving lights with real-time sound in p5.js. It starts with 1,500 particles grouped in the center to look like a glowing star cluster. Instead of moving randomly, these particles follow smooth, wave-like paths created by mathematical "noise," making them look like they are floating in water.
+*For the final piece, this is an interactive art piece that combines moving lights with real-time sound in p5.js.
+https://editor.p5js.org/kr3531/sketches/Sz72-Atfu
+
+It starts with 1,500 particles grouped in the center to look like a glowing star cluster. Instead of moving randomly, these particles follow smooth, wave-like paths created by mathematical "noise," making them look like they are floating in water.
 
 When particles get close to each other, they automatically connect with thin lines to form a digital web. This whole system reacts to the mouse: as we move, the sound changes its pitch and clarity. By linking movement and music, the project creates a simple but beautiful sensory experience where you can "touch" the digital flow.
 
