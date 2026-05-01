@@ -4,14 +4,14 @@
 # week 7 final 
 It detects faces from the camera feed and draws them as kid-style doodles on graph paper.
 The starting point was that I wanted to use code to imitate kid drawings, that has wobbly lines, exaggerated faces, random crayon hair, a sun in the corner. Kid drawings are not precise on purpose, so there is no algorithm to copy directly. A lot of the work was figuring out how to make the output look hand-drawn instead of computer-generated.
-<img width="1115" height="640" alt="截屏2026-05-01 上午12 12 40" src="https://github.com/user-attachments/assets/1909e65e-f4a9-4aba-8a6c-f506dec6d80a" />
-<img width="1512" height="982" alt="截屏2026-05-01 上午12 12 53" src="https://github.com/user-attachments/assets/f114b4f8-7618-4e3d-a049-26b03e49eb7f" />
+<img width="600" height="350" alt="截屏2026-05-01 上午12 12 40" src="https://github.com/user-attachments/assets/1909e65e-f4a9-4aba-8a6c-f506dec6d80a" />
+<img width="600" height="350" alt="截屏2026-05-01 上午12 12 53" src="https://github.com/user-attachments/assets/f114b4f8-7618-4e3d-a049-26b03e49eb7f" />
 
-<img width="748" height="601" alt="截屏2026-04-30 下午11 38 51" src="https://github.com/user-attachments/assets/511a03ba-18f8-4acd-9b91-6f7905c7bebe" />
-<img width="1123" height="637" alt="doodle-face-sketch (1)" src="https://github.com/user-attachments/assets/940478f6-c9db-4ac1-a941-6bb28dba2a52" />
-<img width="1128" height="563" alt="截屏2026-04-30 下午11 06 43" src="https://github.com/user-attachments/assets/317a5f1b-defd-4e07-8137-d642717c5cf4" />
-<img width="955" height="639" alt="截屏2026-04-30 下午11 05 21" src="https://github.com/user-attachments/assets/3f9f1ad3-52ec-4cd4-b95f-cb8bd41cf303" />
-<img width="1390" height="802" alt="截屏2026-04-30 下午10 53 25" src="https://github.com/user-attachments/assets/00b2f0a8-855a-4e09-933d-b9c5573057f2" />
+<img width="600" height="350" alt="截屏2026-04-30 下午11 38 51" src="https://github.com/user-attachments/assets/511a03ba-18f8-4acd-9b91-6f7905c7bebe" />
+<img width="600" height="350" alt="doodle-face-sketch (1)" src="https://github.com/user-attachments/assets/940478f6-c9db-4ac1-a941-6bb28dba2a52" />
+<img width="600" height="350" alt="截屏2026-04-30 下午11 06 43" src="https://github.com/user-attachments/assets/317a5f1b-defd-4e07-8137-d642717c5cf4" />
+<img width="600" height="350" alt="截屏2026-04-30 下午11 05 21" src="https://github.com/user-attachments/assets/3f9f1ad3-52ec-4cd4-b95f-cb8bd41cf303" />
+<img width="600" height="350" alt="截屏2026-04-30 下午10 53 25" src="https://github.com/user-attachments/assets/00b2f0a8-855a-4e09-933d-b9c5573057f2" />
 
 
 Below are the main implementation points.
