@@ -25,7 +25,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - Althea -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - Arial -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - gabriel -- [Title of homework](Link to your homework sketch named ims05-nickname)
-- jerry -- [Title of homework](Link to your homework sketch named ims05-nickname)
+- jerry -- [ims05--jerry](https://github.com/jerryisjenny/ims-2026-jerry/tree/main/VendingMachine)
 - Kylie -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - Yifan -- [Title of homework](Link to your homework sketch named ims05-nickname)
 - Kayla -- [Title of homework](Link to your homework sketch named ims05-nickname)
@@ -40,7 +40,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - Althea -- [ims04-Althea](https://editor.p5js.org/AltheaXiu/sketches/sREaI9DlU)
 - Arial -- [ims03-Arial](https://editor.p5js.org/rh3900/sketches/25k0XH6sn), I am basing on the original sketch I found, so this is the same sketch as last week.
 - gabriel -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- jerry -- [Title of homework](Link to your homework sketch named ims01-nickname)
+- jerry -- [ims04--jerry](https://github.com/p5videoKit/IM-Screens-2026-03-itp/wiki/jerry)
 - Kylie -- [ims04-kylie](https://editor.p5js.org/kr3531/sketches/6u-8RD3L_)
 - Yifan -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Kayla -- [Title of homework](Link to your homework sketch named ims01-nickname)
