@@ -5,6 +5,10 @@
 It detects faces from the camera feed and draws them as kid-style doodles on graph paper.
 The starting point was that I wanted to use code to imitate kid drawings, that has wobbly lines, exaggerated faces, random crayon hair, a sun in the corner. Kid drawings are not precise on purpose, so there is no algorithm to copy directly. A lot of the work was figuring out how to make the output look hand-drawn instead of computer-generated.
 
+### Moodboard
+<img width="1437" height="741" alt="截屏2026-05-01 上午12 59 57" src="https://github.com/user-attachments/assets/2a603711-77cf-456d-9a83-92f837a3ad5f" />
+
+
 ### Final Version:
 
 https://editor.p5js.org/yc4351/sketches/jawb8K6LA
