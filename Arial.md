@@ -179,3 +179,62 @@ When `ballConstraint` is active, two things happen simultaneously:
 2. The body/hand repulsion is **disabled** entirely, so nothing is pushing them away
 
 The result is that stars rush in from all directions and compress into a living, wobbling ball between the palms. Slowly bringing the hands closer shrinks the ball radius and squeezes the stars tighter. Opening the hands drops `ballConstraint` back to null and the repulsion force turns back on — the stars scatter outward again.
+
+# Week 6 Progress
+
+## What I built
+
+This week I connected the installation to the outside world. Anyone in the room can now scan a QR code, open a mobile page on their phone, customize their own star, and watch it appear live on the main canvas.
+
+---
+
+## 1. Mobile customization page
+
+Built a standalone `mobile.html` that works as a one-page form on any phone browser. It has five controls:
+
+- **Name** — free text input; the page automatically extracts initials (e.g. "Ruijia Hu" → "RH") and displays them as a preview. The submit button stays disabled until at least one initial is detected.
+- **Color** — a full color picker paired with a hue gradient slider. The two stay in sync: dragging the slider updates the color picker, and picking a color from the wheel syncs the hue slider back by converting hex to HSL on the fly.
+- **Size** — slider from 15 to 45px, capped at the same size as the main star so no user star can dominate the canvas.
+- **Opacity** — slider from 20 to 100, controls how transparent the star appears on the main canvas.
+- **Glow** — slider from 0 to 40, controls the number and spread of soft luminous layers drawn behind the star.
+
+The page also has a live p5.js preview embedded at the top — a 200×200 canvas that shows the star already moving with the current settings before the user submits, including the glow layers and initials rendered in real time.
+
+---
+
+## 2. Firebase Realtime Database sync
+
+Set up a Firebase Realtime Database. When a user hits **Send to the Sky**, the page pushes a record to the `stars` node containing: `initials`, `hue`, `size`, `opacity`, `glow`, and a `timestamp`.
+
+On the main sketch side, `db.ref("stars").on("child_added")` fires every time a new record arrives. It immediately spawns a new `Star` instance at a random canvas position with the submitted parameters. The connection is live — there is no polling and no page refresh needed on either end.
+
+---
+
+## 3. Star class updated to support custom appearance
+
+The `Star` constructor now accepts two extra optional parameters: `opacity` and `glow`. Both default to sensible values so the 80 background stars that spawn at startup are unaffected.
+
+The `draw()` method was extended to handle glow rendering. When `glow > 0`, it draws a series of scaled-up copies of the star shape behind the main body, each with progressively lower alpha. The number of layers and the spread scale with the `glow` value. The main star body then draws on top with the user's chosen opacity.
+
+Initials are drawn centered on the star in bold, sized relative to the star's current radius. Stars without initials (the 80 background stars) skip this step entirely.
+
+---
+
+## 4. QR code on main canvas
+
+The QR code image (`QR.png`) is loaded in `preload()` and drawn every frame in the bottom-left corner of the canvas, inside a rounded white rectangle. It links to the deployed `mobile.html` on GitHub Pages so anyone on the same network — or any network — can scan and participate.
+
+---
+
+## 5. Spawn system simplified
+
+Removed the timed spawn cycle from last week (one star every 40 seconds up to 500). The canvas now starts with **80 randomly generated background stars** that appear immediately on load, giving the installation visual density from the first second. New stars are added only when someone submits from their phone.
+
+---
+
+## Sources
+
+- Base sketch: [p5.js Soft Body example](https://p5js.org/examples/math-and-physics-soft-body/) — Ira Greenberg / Darren Kessner, CC BY-NC-SA 4.0
+- Firebase Realtime Database: [firebase.google.com](https://firebase.google.com/docs/database)
+- ml5.js bodyPose / handPose: [ml5js.org](https://ml5js.org)
+- Mobile UI, Firebase sync logic, Star class extensions, glow rendering: developed with Claude
