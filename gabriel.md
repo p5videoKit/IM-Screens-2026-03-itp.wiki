@@ -35,3 +35,9 @@ I also made a second sketch using the logic from JHT's drawPoints sketch to draw
 ## Week 6
 
 For next week I plan on adding another state to the cycle so that it becomes rest -> noise -> transition and the cycle begins again. I also want to add more drawings and see if I can handle the difference in point count between drawings in a more elegant way.
+
+## Week 7
+
+[sketch[(https://gg447062.github.io/ims-2026-gabriel/ims05-gabriel/index.html)
+
+I was able to add the third state to the drawing and added new drawings. I used portraits from the Russian avant garde collective called OBERIU.
