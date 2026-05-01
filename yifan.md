@@ -8,6 +8,8 @@ The starting point was that I wanted to use code to imitate kid drawings, that h
 ### Final Version:
 
 https://editor.p5js.org/yc4351/sketches/jawb8K6LA
+<img width="548" height="438" alt="截屏2026-05-01 上午12 52 45" src="https://github.com/user-attachments/assets/2d74b040-006a-4c7c-a7fc-c91ed511c39f" />
+<img width="1312" height="1088" alt="WechatIMG213573" src="https://github.com/user-attachments/assets/8241fd6b-4d4f-4ef9-ad3b-1b1db4816cef" />
 
 <img width="600" height="350" alt="截屏2026-05-01 上午12 12 40" src="https://github.com/user-attachments/assets/1909e65e-f4a9-4aba-8a6c-f506dec6d80a" />
 <img width="600" height="350" alt="截屏2026-05-01 上午12 12 53" src="https://github.com/user-attachments/assets/f114b4f8-7618-4e3d-a049-26b03e49eb7f" />
