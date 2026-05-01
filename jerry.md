@@ -110,3 +110,43 @@ Can you explain to me what "vxx" actually means? Because I always thought that a
 Do you remember my code mentioned displaying a QR code on the main screen? I have generated it now; should I just put it in the folder, or do I need to change anything else?
 
 Why is the QR code not showing up?
+
+
+## Lesson summary
+What You Can Learn
+1. Browser Caching & Cache Busting
+What happened: Code was pushed but the page still showed the old version (stuck at v61).
+
+Lesson: Browsers cache JS/CSS files aggressively. If the filename doesn't change, the browser reuses the old file without checking the server. Appending ?v=68 to a script URL makes the browser treat it as a new file and download it fresh. The catch: if index.html itself is cached, the old version numbers inside it are also stale — which is why hard refresh (Cmd+Shift+R) or incognito mode is sometimes the only way to force an update. This is why bumping the version number on every change matters.
+
+2. Mobile Performance: Camera Resolution
+What happened: The phone showed a black screen and froze completely about 2 seconds after the camera started.
+
+Lesson: Mobile cameras default to native resolution (e.g. 1280×960) if you don't specify constraints. Every frame, p5.js was trying to read ~20MB of pixel data from the GPU — the device couldn't keep up, threw an internal error, and called noLoop(), which silently stops the draw loop. The fix was adding width: { ideal: 240 }, height: { ideal: 320 } to the camera constraints. The broader lesson: p5.js stops silently on uncaught errors, so always add a global window.onerror handler to surface them. Always test camera apps on a real mobile device, not just a desktop browser.
+
+3. Hidden Defaults in Browser APIs and Libraries
+What happened: The microphone permission appeared without being requested. The phone speaker played live audio from the mic.
+
+Lesson: Library defaults can surprise you. p5.js 1.10 changed createCapture() to request { video: true, audio: true } by default — audio: false must be set explicitly. Similarly, captured video elements are not muted by default, so live mic input feeds back through the speaker in real time. The fix was adding audio: false to the constraints and my.video.elt.muted = true. When a library update causes unexpected behaviour, reading the source code or changelog is often the fastest path to the answer.
+
+4. Browser Autoplay Policy
+What happened: Audio played correctly on the first page load, but stopped working after every refresh. The debug overlay showed unlocked: false.
+
+Lesson: Browsers block audio playback until the user has interacted with the page (a click or tap). Firebase data arrives almost immediately after page load — long before the user has clicked "Start Display" — so the audio check ran with audioUnlocked = false and was skipped. Clicking "Start Display" later did nothing because the slots were already loaded. The fix was to decouple fetching the audio URL from playing it: store the URL on the slot element when it loads, then play all stored URLs inside the click handler. This is a pattern you will encounter in almost every web audio project.
+
+5. iOS Audio Recording Compatibility
+Lesson: iOS Safari only supports audio/mp4 for MediaRecorder — audio/webm is not supported and will either fail silently or throw an error. The right approach is to probe supported formats at runtime using MediaRecorder.isTypeSupported() and try them in priority order. You also need to store the file extension in the database alongside the audio file, because the screen side needs to know the format in order to construct the correct playback URL.
+
+6. Real-time Multi-device Sync with Firebase
+Lesson: Firebase Realtime Database lets you synchronise state across devices instantly without writing a server. The architecture used here is a common and efficient pattern: store only metadata (timestamps, file paths, frame counts) in the database, and store binary files (images, audio) in Firebase Storage. Firebase observers fire on every change, but you should not update the UI directly inside a callback — instead, set a pending flag and handle it in the draw loop. This avoids race conditions and keeps all rendering on the main thread.
+
+7. GitHub Pages Deployment
+What happened: Code was pushed repeatedly but the live page stayed at v61. The deployment had never actually run.
+
+Lesson: GitHub Pages does not automatically deploy on every push. It has two modes: deploy from a branch (simple, no workflow needed), or deploy via GitHub Actions (flexible, requires a .github/workflows/deploy.yml file). If the repository is configured for Actions mode but the workflow file is missing, nothing ever deploys — even if every push succeeds. Always check the Actions tab to confirm deployments are completing. New repositories also need GitHub Pages enabled manually in Settings → Pages.
+
+8. Hidden Behaviour in Third-party Libraries
+What happened: Setting my.showQRCode = () => true caused a large "POWER TO THE PEOPLE! scan the qrcode to control this screen" overlay to appear on the phone page — text that existed nowhere in the project files.
+
+Lesson: When using a library, every configuration property is a contract with the library, not just a local variable. The showQRCode flag was a hook that moLib read internally to decide whether to render its own built-in UI. Setting it to true triggered that behaviour unexpectedly. When something unexplained appears on screen, check which library reads that property before assuming it is a bug in your own code. The safest approach is to keep library hooks at their default values and handle the feature yourself in plain code.
+
