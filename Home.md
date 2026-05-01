@@ -11,7 +11,7 @@ Welcome to the IM-Screens-2026-03-itp wiki!
 - Arial -- [ims-06-Arial](https://ruijiahu.github.io/ims-2026-Arial/ims05-Arial/index.html)
 - gabriel -- [ims-05-Gabriel](https://gg447062.github.io/ims-2026-gabriel/ims05-gabriel/index.html)
 - jerry -- [ims-06-jerry](https://jerryisjenny.github.io/ims-2026-jerry/FinalVending/?screen=1)
-- Kylie -- [Title of homework](Link to your homework sketch named ims06-nickname)
+- Kylie -- [ims-06-kylie](https://editor.p5js.org/kr3531/sketches/Sz72-Atfu)
 - Yifan -- [Title of homework](Link to your homework sketch named ims06-nickname)
 - Kayla -- [Title of homework](Link to your homework sketch named ims06-nickname)
 
